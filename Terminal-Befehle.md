@@ -46,7 +46,6 @@ Clone | Ein Repo von GitHub auf den eigenen Computer kopieren
 Alle Befehle die ihr für die Gainly-Entwicklung braucht. Zum Nachschlagen, nicht zum Auswendiglernen.
 
 ---
----
 
 ## 3. Git Befehle
 
