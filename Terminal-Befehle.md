@@ -14,19 +14,19 @@
 <pre><code class="language-bash"># Status prüfen – zeigt was geändert/neu/gelöscht wurde
 git status
 
-# Alle Änderungen zum Commit vormerken
+#### Alle Änderungen zum Commit vormerken
 git add .
 
-# Nur bestimmte Datei vormerken
+#### Nur bestimmte Datei vormerken
 git add src/App.jsx
 
-# Nur bestimmten Ordner vormerken
+#### Nur bestimmten Ordner vormerken
 git add docs/database/
 
-# Commit erstellen (Snapshot mit Beschreibung)
+#### Commit erstellen (Snapshot mit Beschreibung)
 git commit -m "feat: Login-Seite hinzugefügt"
 
-# Auf GitHub hochladen
+#### Auf GitHub hochladen
 git push
 </code></pre>
 <p><strong>Zusammengefasst (der Standard-Flow):</strong></p>
@@ -64,7 +64,7 @@ Alle Befehle die ihr für die Gainly-Entwicklung braucht. Zum Nachschlagen, nich
 ### Täglicher Workflow
 
 ```bash
-# Status prüfen – zeigt was geändert/neu/gelöscht wurde
+#### Status prüfen – zeigt was geändert/neu/gelöscht wurde
 git status
 
 #### Alle Änderungen zum Commit vormerken
