@@ -11,7 +11,7 @@
 <hr>
 <h2>Git Befehle</h2>
 <h3>Täglicher Workflow</h3>
-<pre><code class="language-bash"># Status prüfen – zeigt was geändert/neu/gelöscht wurde
+# Status prüfen – zeigt was geändert/neu/gelöscht wurde
 git status
 
 #### Alle Änderungen zum Commit vormerken
